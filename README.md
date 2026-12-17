@@ -34,5 +34,3 @@ The product team wants to segment customers for a new feature. The code creates 
 ## How to run
 
 The notebooks need Python 3.12 with pandas, numpy and matplotlib. SQLite comes with Python.
-
-Open a notebook in VS Code or Jupyter, choose the `akademibootcamp` kernel (the project `.venv`), and run all the cells from top to bottom.
